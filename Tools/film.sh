@@ -1,0 +1,5 @@
+#!/bin/bash
+# Готовая игра без окна (APP=путь снимает другую сборку): film.sh СЕК папка ШИР ВЫС ключи... Сторож убивает её, если на экране появится окно.
+cd "$(dirname "$0")/.."; T=$1; O=$2; W=$3; H=$4; shift 4; mkdir -p "$O"; O=$(cd "$O" && pwd); C=${TMPDIR:-/tmp}/qd_test; rm -rf "$C"; mkdir -p "$C"; cp -Rc "${APP:-Dist/Mac/QuietDistrict.app}" "$C/QuietDistrict.app"; plutil -replace LSUIElement -bool true "$C/QuietDistrict.app/Contents/Info.plist"; codesign --force -s - "$C/QuietDistrict.app" 2>/dev/null # копия без песочницы, иначе снимки не сохранить
+"$PWD/Tools/quiet/guard" $T "$C/QuietDistrict.app/Contents/MacOS/QuietDistrict" -RenderOffScreen -nosplash -windowed -ResX=$W -ResY=$H -ForceRes -nosound -unattended "-ExecCmds=t.IdleWhenNotForeground 0,t.MaxFPS 0" -stdout -FullStdOutLogOutput -qdquiet "-ini:Input:[/Script/Engine.InputSettings]:bCaptureMouseOnLaunch=False,[/Script/Engine.InputSettings]:DefaultViewportMouseCaptureMode=NoCapture" -qdshots="$O" "$@" > "$O/log.txt" 2>&1
+rm -rf "$C"; grep -E 'СТОРОЖ|QD |Fatal|Assertion' "$O/log.txt" | sed 's/^\[[^]]*\]\[[ 0-9]*\]//' | cut -c1-240

@@ -1,0 +1,8 @@
+Content/
+Saved/
+Intermediate/
+Binaries/
+DerivedDataCache/
+Dist/
+__pycache__/
+.DS_Store

@@ -1,0 +1,1170 @@
+{
+ "prop_sedan": [
+  {
+   "name": "well",
+   "color": [
+    0.014999999664723873,
+    0.014999999664723873,
+    0.014999999664723873
+   ],
+   "metal": 0,
+   "rough": 0.8999999761581421,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "paint",
+   "color": [
+    0.12999999523162842,
+    0.17000000178813934,
+    0.23999999463558197
+   ],
+   "metal": 1.0,
+   "rough": 1.0,
+   "base": "sedan_sedan_paint_grime.png",
+   "normal": null
+  },
+  {
+   "name": "frit",
+   "color": [
+    0.00800000037997961,
+    0.00800000037997961,
+    0.008999999612569809
+   ],
+   "metal": 0,
+   "rough": 0.11999999731779099,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "trim",
+   "color": [
+    0.02500000037252903,
+    0.02500000037252903,
+    0.027000000700354576
+   ],
+   "metal": 0,
+   "rough": 0.6000000238418579,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "trim_gloss",
+   "color": [
+    0.012000000104308128,
+    0.012000000104308128,
+    0.014000000432133675
+   ],
+   "metal": 0,
+   "rough": 0.11999999731779099,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "glass_front",
+   "color": [
+    0.05999999865889549,
+    0.07500000298023224,
+    0.07999999821186066
+   ],
+   "metal": 0,
+   "rough": 0.029999999329447746,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "glass",
+   "color": [
+    0.03500000014901161,
+    0.04500000178813934,
+    0.05000000074505806
+   ],
+   "metal": 0,
+   "rough": 0.03999999910593033,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "lamp_housing",
+   "color": [
+    0.30000001192092896,
+    0.3100000023841858,
+    0.33000001311302185
+   ],
+   "metal": 1.0,
+   "rough": 0.2800000011920929,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "tl_housing",
+   "color": [
+    0.05999999865889549,
+    0.00800000037997961,
+    0.00800000037997961
+   ],
+   "metal": 0.30000001192092896,
+   "rough": 0.3499999940395355,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "lens_clear",
+   "color": [
+    0.8500000238418579,
+    0.8999999761581421,
+    0.949999988079071
+   ],
+   "metal": 0,
+   "rough": 0.05000000074505806,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "indicator",
+   "color": [
+    0.949999988079071,
+    0.44999998807907104,
+    0.03999999910593033
+   ],
+   "metal": 0,
+   "rough": 0.30000001192092896,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "headlight",
+   "color": [
+    0.9200000166893005,
+    0.9300000071525574,
+    0.949999988079071
+   ],
+   "metal": 0,
+   "rough": 0.10000000149011612,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "lamp_chrome",
+   "color": [
+    0.8500000238418579,
+    0.8600000143051147,
+    0.8799999952316284
+   ],
+   "metal": 1.0,
+   "rough": 0.10000000149011612,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "chrome",
+   "color": [
+    0.9200000166893005,
+    0.9200000166893005,
+    0.9399999976158142
+   ],
+   "metal": 1.0,
+   "rough": 0.07999999821186066,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "grille_mesh",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0,
+   "rough": 0.5,
+   "base": "sedan_grille_mesh_sedan.png",
+   "normal": null
+  },
+  {
+   "name": "lens_red",
+   "color": [
+    0.5,
+    0.014999999664723873,
+    0.014999999664723873
+   ],
+   "metal": 0,
+   "rough": 0.05000000074505806,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "taillight_inner",
+   "color": [
+    0.1599999964237213,
+    0.009999999776482582,
+    0.009999999776482582
+   ],
+   "metal": 0.4000000059604645,
+   "rough": 0.30000001192092896,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "taillight",
+   "color": [
+    0.75,
+    0.029999999329447746,
+    0.019999999552965164
+   ],
+   "metal": 0,
+   "rough": 0.25,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "reverse",
+   "color": [
+    0.8199999928474426,
+    0.8299999833106995,
+    0.8500000238418579
+   ],
+   "metal": 0,
+   "rough": 0.15000000596046448,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "plate",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0,
+   "rough": 0.3499999940395355,
+   "base": "sedan_plate.png",
+   "normal": null
+  },
+  {
+   "name": "plate_text",
+   "color": [
+    0.014999999664723873,
+    0.014999999664723873,
+    0.014999999664723873
+   ],
+   "metal": 0,
+   "rough": 0.4000000059604645,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "interior",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0,
+   "rough": 0.8500000238418579,
+   "base": "sedan_fabric.png",
+   "normal": null
+  },
+  {
+   "name": "interior_hard",
+   "color": [
+    0.05000000074505806,
+    0.05000000074505806,
+    0.054999999701976776
+   ],
+   "metal": 0,
+   "rough": 0.6000000238418579,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "rubber",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0,
+   "rough": 0.8799999952316284,
+   "base": "sedan_sedan_tyre_c.png",
+   "normal": "sedan_sedan_tyre_n.png"
+  },
+  {
+   "name": "rim_lip",
+   "color": [
+    0.699999988079071,
+    0.7099999785423279,
+    0.7300000190734863
+   ],
+   "metal": 1.0,
+   "rough": 0.20000000298023224,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "rim_dark",
+   "color": [
+    0.029999999329447746,
+    0.029999999329447746,
+    0.03500000014901161
+   ],
+   "metal": 0.5,
+   "rough": 0.5,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "rim",
+   "color": [
+    0.5740000009536743,
+    0.5821999907493591,
+    0.5985999703407288
+   ],
+   "metal": 1.0,
+   "rough": 0.30000001192092896,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "disc",
+   "color": [
+    0.3199999928474426,
+    0.3100000023841858,
+    0.30000001192092896
+   ],
+   "metal": 0.8999999761581421,
+   "rough": 0.41999998688697815,
+   "base": null,
+   "normal": null
+  }
+ ],
+ "prop_hatchback_sports": [
+  {
+   "name": "well",
+   "color": [
+    0.014999999664723873,
+    0.014999999664723873,
+    0.014999999664723873
+   ],
+   "metal": 0,
+   "rough": 0.8999999761581421,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "paint",
+   "color": [
+    0.05000000074505806,
+    0.2199999988079071,
+    0.6200000047683716
+   ],
+   "metal": 1.0,
+   "rough": 1.0,
+   "base": "hatchback-sports_hatchback-sports_paint_grime.png",
+   "normal": null
+  },
+  {
+   "name": "frit",
+   "color": [
+    0.00800000037997961,
+    0.00800000037997961,
+    0.008999999612569809
+   ],
+   "metal": 0,
+   "rough": 0.11999999731779099,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "glass_front",
+   "color": [
+    0.05999999865889549,
+    0.07500000298023224,
+    0.07999999821186066
+   ],
+   "metal": 0,
+   "rough": 0.029999999329447746,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "trim",
+   "color": [
+    0.02500000037252903,
+    0.02500000037252903,
+    0.027000000700354576
+   ],
+   "metal": 0,
+   "rough": 0.6000000238418579,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "trim_gloss",
+   "color": [
+    0.012000000104308128,
+    0.012000000104308128,
+    0.014000000432133675
+   ],
+   "metal": 0,
+   "rough": 0.11999999731779099,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "glass",
+   "color": [
+    0.03500000014901161,
+    0.04500000178813934,
+    0.05000000074505806
+   ],
+   "metal": 0,
+   "rough": 0.03999999910593033,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "lamp_housing",
+   "color": [
+    0.30000001192092896,
+    0.3100000023841858,
+    0.33000001311302185
+   ],
+   "metal": 1.0,
+   "rough": 0.2800000011920929,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "tl_housing",
+   "color": [
+    0.05999999865889549,
+    0.00800000037997961,
+    0.00800000037997961
+   ],
+   "metal": 0.30000001192092896,
+   "rough": 0.3499999940395355,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "lens_clear",
+   "color": [
+    0.8500000238418579,
+    0.8999999761581421,
+    0.949999988079071
+   ],
+   "metal": 0,
+   "rough": 0.05000000074505806,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "indicator",
+   "color": [
+    0.949999988079071,
+    0.44999998807907104,
+    0.03999999910593033
+   ],
+   "metal": 0,
+   "rough": 0.30000001192092896,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "headlight",
+   "color": [
+    0.9200000166893005,
+    0.9300000071525574,
+    0.949999988079071
+   ],
+   "metal": 0,
+   "rough": 0.10000000149011612,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "lamp_chrome",
+   "color": [
+    0.8500000238418579,
+    0.8600000143051147,
+    0.8799999952316284
+   ],
+   "metal": 1.0,
+   "rough": 0.10000000149011612,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "grille_mesh",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0,
+   "rough": 0.5,
+   "base": "hatchback-sports_grille_mesh_hatchback-sports.png",
+   "normal": null
+  },
+  {
+   "name": "accent_red",
+   "color": [
+    0.75,
+    0.019999999552965164,
+    0.019999999552965164
+   ],
+   "metal": 0,
+   "rough": 0.30000001192092896,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "lens_red",
+   "color": [
+    0.5,
+    0.014999999664723873,
+    0.014999999664723873
+   ],
+   "metal": 0,
+   "rough": 0.05000000074505806,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "taillight_inner",
+   "color": [
+    0.1599999964237213,
+    0.009999999776482582,
+    0.009999999776482582
+   ],
+   "metal": 0.4000000059604645,
+   "rough": 0.30000001192092896,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "taillight",
+   "color": [
+    0.75,
+    0.029999999329447746,
+    0.019999999552965164
+   ],
+   "metal": 0,
+   "rough": 0.25,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "reverse",
+   "color": [
+    0.8199999928474426,
+    0.8299999833106995,
+    0.8500000238418579
+   ],
+   "metal": 0,
+   "rough": 0.15000000596046448,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "chrome",
+   "color": [
+    0.9200000166893005,
+    0.9200000166893005,
+    0.9399999976158142
+   ],
+   "metal": 1.0,
+   "rough": 0.07999999821186066,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "plate",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0,
+   "rough": 0.3499999940395355,
+   "base": "hatchback-sports_plate.png",
+   "normal": null
+  },
+  {
+   "name": "plate_text",
+   "color": [
+    0.014999999664723873,
+    0.014999999664723873,
+    0.014999999664723873
+   ],
+   "metal": 0,
+   "rough": 0.4000000059604645,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "interior",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0,
+   "rough": 0.8500000238418579,
+   "base": "hatchback-sports_fabric.png",
+   "normal": null
+  },
+  {
+   "name": "interior_hard",
+   "color": [
+    0.05000000074505806,
+    0.05000000074505806,
+    0.054999999701976776
+   ],
+   "metal": 0,
+   "rough": 0.6000000238418579,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "rubber",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0,
+   "rough": 0.8799999952316284,
+   "base": "hatchback-sports_hatchback-sports_tyre_c.png",
+   "normal": "hatchback-sports_hatchback-sports_tyre_n.png"
+  },
+  {
+   "name": "rim_lip",
+   "color": [
+    0.7200000286102295,
+    0.7300000190734863,
+    0.75
+   ],
+   "metal": 1.0,
+   "rough": 0.20000000298023224,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "rim_dark",
+   "color": [
+    0.029999999329447746,
+    0.029999999329447746,
+    0.03500000014901161
+   ],
+   "metal": 0.5,
+   "rough": 0.5,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "rim",
+   "color": [
+    0.590399980545044,
+    0.5985999703407288,
+    0.6150000095367432
+   ],
+   "metal": 1.0,
+   "rough": 0.30000001192092896,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "disc",
+   "color": [
+    0.3199999928474426,
+    0.3100000023841858,
+    0.30000001192092896
+   ],
+   "metal": 0.8999999761581421,
+   "rough": 0.41999998688697815,
+   "base": null,
+   "normal": null
+  }
+ ],
+ "prop_sedan_sports": [
+  {
+   "name": "well",
+   "color": [
+    0.014999999664723873,
+    0.014999999664723873,
+    0.014999999664723873
+   ],
+   "metal": 0,
+   "rough": 0.8999999761581421,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "paint",
+   "color": [
+    0.6200000047683716,
+    0.03999999910593033,
+    0.05000000074505806
+   ],
+   "metal": 1.0,
+   "rough": 1.0,
+   "base": "sedan-sports_sedan-sports_paint_grime.png",
+   "normal": null
+  },
+  {
+   "name": "frit",
+   "color": [
+    0.00800000037997961,
+    0.00800000037997961,
+    0.008999999612569809
+   ],
+   "metal": 0,
+   "rough": 0.11999999731779099,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "glass_front",
+   "color": [
+    0.05999999865889549,
+    0.07500000298023224,
+    0.07999999821186066
+   ],
+   "metal": 0,
+   "rough": 0.029999999329447746,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "trim",
+   "color": [
+    0.02500000037252903,
+    0.02500000037252903,
+    0.027000000700354576
+   ],
+   "metal": 0,
+   "rough": 0.6000000238418579,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "glass",
+   "color": [
+    0.03500000014901161,
+    0.04500000178813934,
+    0.05000000074505806
+   ],
+   "metal": 0,
+   "rough": 0.03999999910593033,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "trim_gloss",
+   "color": [
+    0.012000000104308128,
+    0.012000000104308128,
+    0.014000000432133675
+   ],
+   "metal": 0,
+   "rough": 0.11999999731779099,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "lamp_housing",
+   "color": [
+    0.30000001192092896,
+    0.3100000023841858,
+    0.33000001311302185
+   ],
+   "metal": 1.0,
+   "rough": 0.2800000011920929,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "tl_housing",
+   "color": [
+    0.05999999865889549,
+    0.00800000037997961,
+    0.00800000037997961
+   ],
+   "metal": 0.30000001192092896,
+   "rough": 0.3499999940395355,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "lens_clear",
+   "color": [
+    0.8500000238418579,
+    0.8999999761581421,
+    0.949999988079071
+   ],
+   "metal": 0,
+   "rough": 0.05000000074505806,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "indicator",
+   "color": [
+    0.949999988079071,
+    0.44999998807907104,
+    0.03999999910593033
+   ],
+   "metal": 0,
+   "rough": 0.30000001192092896,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "headlight",
+   "color": [
+    0.9200000166893005,
+    0.9300000071525574,
+    0.949999988079071
+   ],
+   "metal": 0,
+   "rough": 0.10000000149011612,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "lamp_chrome",
+   "color": [
+    0.8500000238418579,
+    0.8600000143051147,
+    0.8799999952316284
+   ],
+   "metal": 1.0,
+   "rough": 0.10000000149011612,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "grille_mesh",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0,
+   "rough": 0.5,
+   "base": "sedan-sports_grille_mesh_sedan-sports.png",
+   "normal": null
+  },
+  {
+   "name": "lens_red",
+   "color": [
+    0.5,
+    0.014999999664723873,
+    0.014999999664723873
+   ],
+   "metal": 0,
+   "rough": 0.05000000074505806,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "taillight_inner",
+   "color": [
+    0.1599999964237213,
+    0.009999999776482582,
+    0.009999999776482582
+   ],
+   "metal": 0.4000000059604645,
+   "rough": 0.30000001192092896,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "taillight",
+   "color": [
+    0.75,
+    0.029999999329447746,
+    0.019999999552965164
+   ],
+   "metal": 0,
+   "rough": 0.25,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "reverse",
+   "color": [
+    0.8199999928474426,
+    0.8299999833106995,
+    0.8500000238418579
+   ],
+   "metal": 0,
+   "rough": 0.15000000596046448,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "chrome",
+   "color": [
+    0.9200000166893005,
+    0.9200000166893005,
+    0.9399999976158142
+   ],
+   "metal": 1.0,
+   "rough": 0.07999999821186066,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "plate",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0,
+   "rough": 0.3499999940395355,
+   "base": "sedan-sports_plate.png",
+   "normal": null
+  },
+  {
+   "name": "plate_text",
+   "color": [
+    0.014999999664723873,
+    0.014999999664723873,
+    0.014999999664723873
+   ],
+   "metal": 0,
+   "rough": 0.4000000059604645,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "interior",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0,
+   "rough": 0.8500000238418579,
+   "base": "sedan-sports_fabric.png",
+   "normal": null
+  },
+  {
+   "name": "interior_hard",
+   "color": [
+    0.05000000074505806,
+    0.05000000074505806,
+    0.054999999701976776
+   ],
+   "metal": 0,
+   "rough": 0.6000000238418579,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "rubber",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0,
+   "rough": 0.8799999952316284,
+   "base": "sedan-sports_sedan-sports_tyre_c.png",
+   "normal": "sedan-sports_sedan-sports_tyre_n.png"
+  },
+  {
+   "name": "rim_lip",
+   "color": [
+    0.20000000298023224,
+    0.20000000298023224,
+    0.20999999344348907
+   ],
+   "metal": 1.0,
+   "rough": 0.20000000298023224,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "rim_dark",
+   "color": [
+    0.029999999329447746,
+    0.029999999329447746,
+    0.03500000014901161
+   ],
+   "metal": 0.5,
+   "rough": 0.5,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "rim",
+   "color": [
+    0.164000004529953,
+    0.164000004529953,
+    0.17219999432563782
+   ],
+   "metal": 1.0,
+   "rough": 0.3199999928474426,
+   "base": null,
+   "normal": null
+  },
+  {
+   "name": "disc",
+   "color": [
+    0.3199999928474426,
+    0.3100000023841858,
+    0.30000001192092896
+   ],
+   "metal": 0.8999999761581421,
+   "rough": 0.41999998688697815,
+   "base": null,
+   "normal": null
+  }
+ ],
+ "prop_tree_elm_a": [
+  {
+   "name": "leaves_elm",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0,
+   "rough": 0.6200000047683716,
+   "base": "tree_elm_a_leaves_elm_tex.png",
+   "normal": null
+  },
+  {
+   "name": "bark_elm",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0,
+   "rough": 0.9200000166893005,
+   "base": "tree_elm_a_bark_elm_albedo.png",
+   "normal": "tree_elm_a_bark_elm_normal.png"
+  }
+ ],
+ "prop_tree_elm_b": [
+  {
+   "name": "leaves_elm",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0,
+   "rough": 0.6200000047683716,
+   "base": "tree_elm_b_leaves_elm_tex.png",
+   "normal": null
+  },
+  {
+   "name": "bark_elm",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0,
+   "rough": 0.9200000166893005,
+   "base": "tree_elm_b_bark_elm_albedo.png",
+   "normal": "tree_elm_b_bark_elm_normal.png"
+  }
+ ],
+ "prop_tree_birch_a": [
+  {
+   "name": "leaves_birch",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0,
+   "rough": 0.6200000047683716,
+   "base": "tree_birch_a_leaves_birch_tex.png",
+   "normal": null
+  },
+  {
+   "name": "bark_birch_branch",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0,
+   "rough": 0.75,
+   "base": "tree_birch_a_bark_birch_branch_albedo.png",
+   "normal": "tree_birch_a_bark_birch_branch_normal.png"
+  },
+  {
+   "name": "bark_birch_trunk",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0,
+   "rough": 0.800000011920929,
+   "base": "tree_birch_a_bark_birch_trunk_albedo.png",
+   "normal": "tree_birch_a_bark_birch_trunk_normal.png"
+  }
+ ],
+ "prop_shrub_a": [
+  {
+   "name": "leaves_shrub_a",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0,
+   "rough": 0.6200000047683716,
+   "base": "shrub_a_leaves_shrub_a_tex.png",
+   "normal": null
+  },
+  {
+   "name": "bark_shrub",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0,
+   "rough": 0.8999999761581421,
+   "base": "shrub_a_bark_shrub_albedo.png",
+   "normal": "shrub_a_bark_shrub_normal.png"
+  }
+ ],
+ "prop_shrub_b": [
+  {
+   "name": "leaves_shrub_b",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0,
+   "rough": 0.6200000047683716,
+   "base": "shrub_b_leaves_shrub_b_tex.png",
+   "normal": null
+  },
+  {
+   "name": "bark_shrub",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metal": 0,
+   "rough": 0.8999999761581421,
+   "base": "shrub_b_bark_shrub_albedo.png",
+   "normal": "shrub_b_bark_shrub_normal.png"
+  }
+ ]
+}
